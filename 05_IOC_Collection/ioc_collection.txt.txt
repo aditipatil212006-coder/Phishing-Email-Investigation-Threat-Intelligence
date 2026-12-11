@@ -1,0 +1,39 @@
+PROJECT: Phishing Email Investigation & Threat Intelligence
+
+IOC COLLECTION
+
+1. EMAIL ADDRESS
+support@bank-security.example
+
+2. DOMAIN
+bank-security.example
+
+3. URL
+https://bank-security.example/verify
+
+4. IP ADDRESS
+104.20.23.154
+
+5. RELATED DOMAIN
+example.com
+
+6. TEST URL
+https://example.com
+
+7. FILE HASH
+Not available
+
+IOC INVESTIGATION NOTES:
+
+- The email address belongs to our fictional
+  training sample.
+- The phishing-style domain is reserved.
+- The suspicious URL is fictional.
+- The IP belongs to Cloudflare infrastructure.
+- No malicious verdict has been established.
+- File hash was not available because no
+  attachment was investigated.
+
+FINAL IOC ASSESSMENT:
+These are investigation indicators, not confirmed
+malicious IOCs. Further evidence is required.

@@ -1,0 +1,38 @@
+PROJECT: Phishing Email Investigation & Threat Intelligence
+
+TOOL: AbuseIPDB
+
+IP ADDRESS: 104.20.23.154
+
+ABUSE CONFIDENCE SCORE: 0%
+RISK LEVEL: Low
+ACTIVITY: Neutral
+
+TOTAL REPORTS: 6
+REPORTERS: 5
+
+ISP: Cloudflare, Inc.
+USAGE TYPE: Content Delivery Network
+ASN: AS13335
+DOMAIN: cloudflare.com
+
+COUNTRY: United States
+CITY: San Francisco, California
+
+WHITELIST STATUS:
+Whitelisted Cloudflare reverse proxy subnet
+104.16.0.0/13
+
+SOC ANALYST OBSERVATION:
+The investigated IP belongs to Cloudflare
+reverse proxy infrastructure.
+
+The abuse confidence score is 0%.
+The IP reputation alone does not establish
+the safety or maliciousness of the website.
+
+CONCLUSION:
+No strong abuse signal was reported by
+AbuseIPDB for this IP at the time of lookup.
+Further investigation of the actual domain
+and URL is required.

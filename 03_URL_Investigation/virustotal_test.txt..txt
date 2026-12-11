@@ -1,0 +1,21 @@
+PROJECT: Phishing Email Investigation & Threat Intelligence
+
+TOOL: VirusTotal
+
+URL: https://example.com
+
+DETECTION RATIO: 0/93
+
+MALICIOUS: 0
+TOTAL VENDORS: 93
+
+ANALYST OBSERVATION:
+No security vendors flagged the URL as malicious
+in the reported VirusTotal scan.
+
+CONCLUSION:
+No malicious detections reported.
+This is a harmless test domain used for learning.
+
+NOTE:
+Zero detections do not guarantee absolute safety.

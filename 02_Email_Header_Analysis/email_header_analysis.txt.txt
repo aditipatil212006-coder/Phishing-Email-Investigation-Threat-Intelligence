@@ -1,0 +1,30 @@
+PROJECT: Phishing Email Investigation & Threat Intelligence
+
+TOOL: MXToolbox Email Header Analyzer
+
+RESULTS:
+
+1. Subject: Urgent! Your Bank Account Will Be Suspended
+2. Sender: support@bank-security.example
+3. Receiver: user@example.com
+4. Received Delay: 0 seconds
+5. MIME Version: 1.0
+6. Content Type: text/plain
+
+SECURITY OBSERVATIONS:
+
+- Urgency-based subject line.
+- Sender identity is not independently verified.
+- Received server headers are missing.
+- SPF authentication: Not verified.
+- DKIM authentication: Not verified.
+- DMARC authentication: Not verified.
+
+CONCLUSION:
+
+The email contains suspicious characteristics.
+However, the available header information is
+insufficient to confirm sender authenticity.
+
+Further URL and threat intelligence investigation
+is required.

@@ -1,0 +1,21 @@
+From: Bank Security Team <support@bank-security.example>
+To: user@example.com
+Subject: Urgent! Your Bank Account Will Be Suspended
+Date: Thu, 10 Dec 2026 10:30:00 +0530
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+
+Dear Customer,
+
+We detected unusual activity on your bank account.
+
+Your account will be suspended unless you verify your details immediately.
+
+Please review your account using the link below:
+
+https://bank-security.example/verify
+
+Failure to verify your account may result in temporary account suspension.
+
+Regards,
+Bank Security Team
